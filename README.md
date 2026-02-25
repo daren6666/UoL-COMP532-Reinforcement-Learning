@@ -27,6 +27,12 @@ The notebook evaluates the agents based on:
 - NumPy
 - Matplotlib
 
+## 📊 Experimental Results
+
+![Experimental Results](result.png)
+
+The graph above demonstrates the exploration-exploitation trade-off. The agent with $\epsilon=0.1$ (higher exploration) finds the optimal action faster than the greedy agent.
+
 ## 📝 Usage
 Clone the repo and run the Jupyter Notebook:
 ```bash
